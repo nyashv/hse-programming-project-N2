@@ -1,0 +1,35 @@
+html, body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+body {
+    background-color: lavenderblush;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    z-index: -1;
+    padding-bottom: 550px;
+}
+table td a:hover {
+    color:darkorchid
+}
+/* Одинаковая высота карточек */
+#people-list {
+    align-items: stretch;
+}
+/* Оформление фотографий */
+.people {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+/* Карточки занимают всю доступную высоту */
+#people-list .card {
+    height: 100%;
+}
+#node_for_insert img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
